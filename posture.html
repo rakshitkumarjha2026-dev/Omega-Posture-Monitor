@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Posture Monitor - Home</title>
+  <style>
+    body { font-family: Arial; background: #0f172a; color: white; text-align: center; margin: 0; }
+    nav { background: #1e293b; padding: 15px; }
+    nav a { color: #38bdf8; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 18px; }
+    .container { padding: 40px 20px; max-width: 700px; margin: auto; }
+    .card { background: #1e293b; padding: 20px; border-radius: 8px; margin: 20px 0; }
+    .hours-row { display: flex; justify-content: center; gap: 20px; margin-top: 15px; }
+    .box { background: #0f172a; padding: 15px 25px; border-radius: 6px; border: 1px solid #334155; }
+    .good { color: #4ade80; font-size: 22px; font-weight: bold; }
+    .bad { color: #f87171; font-size: 22px; font-weight: bold; }
+    .tips { text-align: left; line-height: 1.8; }
+    .btn { background: #6366f1; color: white; padding: 12px 25px; text-decoration: none; border-radius: 6px; display: inline-block; margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav>
+    <a href="posture.html">Home</a>
+    <a href="monitor.html">Live Monitor</a>
+    <a href="history.html">History</a>
+    <a href="tips.html">Posture Tips</a>
+    <a href="login.html">Login</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <!-- User Name on Top -->
+    <h1>Welcome, Rakshit Kumar Jha</h1>
+    <p>Smart Posture Monitoring & Alert System</p>
+
+    <!-- Posture Monitor System -->
+    <div class="card">
+      <h2>Posture Monitor System (ESP32 + MPU6050)</h2>
+      <p class="good">Status: Good Posture (Score: 78/100)</p>
+      <p>Current Tilt Angle: <strong>12°</strong> (Safe Limit: Under 20°)</p>
+      <a href="monitor.html" class="btn">Calibrate Sensor</a>
+    </div>
+
+    <!-- Good Posture & Bad Posture Hours -->
+    <div class="card">
+      <h2>Today's Sitting Hours</h2>
+      <div class="hours-row">
+        <div class="box">
+          <p>Good Posture</p>
+          <span class="good">4 hrs 10 mins</span>
+        </div>
+        <div class="box">
+          <p>Bad Posture</p>
+          <span class="bad">1 hr 10 mins</span>
+        </div>
+      </div>
+      <p style="margin-top: 15px; color: #94a3b8;">Total Sitting Time: 5 hrs 20 mins | Vibration Alerts: 8</p>
+    </div>
+
+    <!-- Tips to Correct Posture -->
+    <div class="card tips">
+      <h2 style="text-align: center;">Tips to Correct Posture</h2>
+      <ul>
+        <li>Keep your laptop screen at eye level so your neck stays straight (under 20° tilt).</li>
+        <li>When the wearable vibrates after 30 seconds of slouching, pull your shoulders back.</li>
+        <li>Sit straight against the chair backrest and keep both feet flat on the floor.</li>
+        <li>Recalibrate the sensor whenever you adjust your chair or re-clip the device.</li>
+      </ul>
+    </div>
+
+    <hr/>
+    <a href="about.html" class="btn">Project Details (SENSE - VIT Chennai)</a>
+  </div>
+
+</body>
+</html>

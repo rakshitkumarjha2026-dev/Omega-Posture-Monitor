@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nexus Studio - Contact</title>
+  <style>
+    body { font-family: Arial; background: #0f172a; color: white; text-align: center; margin: 0; }
+    nav { background: #1e293b; padding: 15px; }
+    nav a { color: #38bdf8; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 18px; }
+    form { background: #1e293b; max-width: 400px; margin: 30px auto; padding: 25px; border-radius: 10px; }
+    input, textarea { width: 90%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+    button { background: #22c55e; color: white; padding: 12px 25px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="posture.html">Home</a>
+    <a href="monitor.html">Live Monitor</a>
+    <a href="history.html">History</a>
+    <a href="tips.html">Posture Tips</a>
+    <a href = "login.html">Login</a>
+    <a href ="contact.html">Contact Us</a>
+  </nav>
+  <h1>Contact Us</h1>
+  <form onsubmit="alert('Message Sent Successfully!'); return false;">
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="email" placeholder="Your Email" required><br>
+    <textarea rows="4" placeholder="Project Details" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</body>
+</html>
